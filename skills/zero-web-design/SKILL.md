@@ -1,5 +1,5 @@
 ---
-name: zero-web-design
+name: zero-web-zero-web-copy
 description: Build modern, polished, distinctive websites, landing pages, portfolios, dashboards, and web UIs with deliberate typography, color, spacing, and restrained motion. Use this skill whenever the user asks to build, design, redesign, restyle, or improve anything that runs in a browser, including vague requests like "make it look modern", "make it pop", or "clean this up", even if they never say the word "design".
 ---
 

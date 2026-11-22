@@ -1,5 +1,5 @@
 ---
-name: zero-design-copy
+name: zero-zero-web-zero-web-copy-copy
 description: Write and improve website copy and interface microcopy, including hero headlines, value propositions, calls to action, feature and pricing text, About pages, FAQs, button and form labels, error and empty states, onboarding, and notifications. Use this skill whenever the user asks for website text or landing page copy, headline or tagline options, to rewrite or tighten existing copy, to fix vague or salesy wording, or to write UI text, even if they only say "fill in the text" or "make this sound better".
 ---
 

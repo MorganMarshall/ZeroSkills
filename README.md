@@ -4,18 +4,20 @@ A growing collection of agent skills for design, code, writing, and more. Each s
 
 ## Skills
 
-| Skill                                                | What it does                                                                                                    |
-| ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Skill | What it does |
+| --- | --- |
 | [`zero-web-design`](skills/zero-web-design/SKILL.md) | Builds modern, polished, distinctive websites with deliberate typography, color, spacing, and restrained motion |
+| [`zero-web-copy`](skills/zero-web-copy/SKILL.md) | Writes and improves website copy and microcopy, from hero headlines and calls to action to error and empty states |
+| [`design-business-site`](skills/design-business-site/SKILL.md) | Plans and designs business websites: site structure, page layouts, conversion paths, trust signals, and local findability |
 
 ## Install
 
 Use the `skills` CLI, which detects your agents and installs to the right place:
 
 ```bash
-npx skills add YOUR-USERNAME/ZeroSkills                      # choose skills interactively
+npx skills add YOUR-USERNAME/ZeroSkills                           # choose skills interactively
 npx skills add YOUR-USERNAME/ZeroSkills --skill zero-web-design   # one skill
-npx skills add YOUR-USERNAME/ZeroSkills --list               # list available skills
+npx skills add YOUR-USERNAME/ZeroSkills --list                    # list available skills
 ```
 
 Or copy a skill folder into your agent's skills directory by hand, for example into a project:
@@ -32,8 +34,14 @@ cp -r ZeroSkills/skills/zero-web-design .agents/skills/
 ZeroSkills/
 ├── README.md
 └── skills/
-    └── zero-web-design/
+    ├── zero-web-design/
+    │   └── SKILL.md
+    ├── design-audit/
+    │   └── SKILL.md
+    ├── zero-web-copy/
+    │   └── SKILL.md
+    └── design-business-site/
         └── SKILL.md
 ```
 
-One folder per skill, directly under `skills/`. Each skill's category is the first part of its name, as in `zero-web-design`.
+One folder per skill, directly under `skills/`.
