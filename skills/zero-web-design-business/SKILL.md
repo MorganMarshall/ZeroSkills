@@ -1,5 +1,5 @@
 ---
-name: design-business-site
+name: zero-web-design-business
 description: Plan and design websites for businesses, covering site structure, page layouts, conversion paths, trust signals, and local findability. Use this skill whenever the user wants a website for a business, company, shop, clinic, restaurant, agency, consultancy, startup, or service provider, asks what pages or sections a business site needs, wants more calls, bookings, leads, or sales from their site, or wants to structure, redesign, or relaunch a company site, even if they only say "I need a website for my business".
 ---
 

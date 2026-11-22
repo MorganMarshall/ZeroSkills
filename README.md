@@ -8,7 +8,7 @@ A growing collection of agent skills for design, code, writing, and more. Each s
 | --- | --- |
 | [`zero-web-design`](skills/zero-web-design/SKILL.md) | Builds modern, polished, distinctive websites with deliberate typography, color, spacing, and restrained motion |
 | [`zero-web-copy`](skills/zero-web-copy/SKILL.md) | Writes and improves website copy and microcopy, from hero headlines and calls to action to error and empty states |
-| [`design-business-site`](skills/design-business-site/SKILL.md) | Plans and designs business websites: site structure, page layouts, conversion paths, trust signals, and local findability |
+| [`zero-web-design-business`](skills/zero-web-design-business/SKILL.md) | Plans and designs business websites: site structure, page layouts, conversion paths, trust signals, and local findability |
 
 ## Install
 
@@ -36,11 +36,9 @@ ZeroSkills/
 └── skills/
     ├── zero-web-design/
     │   └── SKILL.md
-    ├── design-audit/
-    │   └── SKILL.md
     ├── zero-web-copy/
     │   └── SKILL.md
-    └── design-business-site/
+    └── zero-web-design-business/
         └── SKILL.md
 ```
 
