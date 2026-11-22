@@ -1,5 +1,14 @@
 # ZeroSkills
 
+```
+|'''''||                           .|'''.|  '||       ||  '||  '||         
+    .|'     ....  ... ..    ...    ||..  '   ||  ..  ...   ||   ||   ....  
+   ||     .|...||  ||' '' .|  '|.   ''|||.   || .'    ||   ||   ||  ||. '  
+ .|'      ||       ||     ||   || .     '||  ||'|.    ||   ||   ||  . '|.. 
+||......|  '|...' .||.     '|..|' |'....|'  .||. ||. .||. .||. .||. |'..|' 
+                                                                           
+ ```                                                                          
+
 A growing collection of agent skills for design, code, writing, and more. Each skill is a standard `SKILL.md` folder that works with any agent supporting the Agent Skills format.
 
 ## Skills
