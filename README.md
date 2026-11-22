@@ -1,0 +1,39 @@
+# ZeroSkills
+
+A growing collection of agent skills for design, code, writing, and more. Each skill is a standard `SKILL.md` folder that works with any agent supporting the Agent Skills format.
+
+## Skills
+
+| Skill                                                | What it does                                                                                                    |
+| ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| [`zero-web-design`](skills/zero-web-design/SKILL.md) | Builds modern, polished, distinctive websites with deliberate typography, color, spacing, and restrained motion |
+
+## Install
+
+Use the `skills` CLI, which detects your agents and installs to the right place:
+
+```bash
+npx skills add YOUR-USERNAME/ZeroSkills                      # choose skills interactively
+npx skills add YOUR-USERNAME/ZeroSkills --skill zero-web-design   # one skill
+npx skills add YOUR-USERNAME/ZeroSkills --list               # list available skills
+```
+
+Or copy a skill folder into your agent's skills directory by hand, for example into a project:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/ZeroSkills.git
+mkdir -p .agents/skills
+cp -r ZeroSkills/skills/zero-web-design .agents/skills/
+```
+
+## Layout
+
+```
+ZeroSkills/
+├── README.md
+└── skills/
+    └── zero-web-design/
+        └── SKILL.md
+```
+
+One folder per skill, directly under `skills/`. Each skill's category is the first part of its name, as in `zero-web-design`.
