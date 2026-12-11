@@ -1,7 +1,6 @@
 ---
 name: zero-web-design-v2
 description: Design and build polished websites and web apps with a committed visual direction. Use when creating, redesigning, or restyling web interfaces — landing pages, portfolios, storefronts, events, long-form stories, dashboards, tools, or resumes — covering layout, color, typography, custom imagery, and motion.
-license: Apache-2.0
 ---
 
 # Design Web v2
